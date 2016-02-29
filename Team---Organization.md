@@ -1,6 +1,5 @@
 # Team Robo-Patrol
 
-
 | Name | Function |
 | --- | --- |
 | Simon Schwarz | Product Owner |
@@ -12,3 +11,8 @@
 | Joel Simmler | Member |
 | Jonathan Werren | Member |
 | André Stocker | Member |
+
+# Team Guidelines
+
+* Code changes are peer-reviewed
+** Create Pull requests
