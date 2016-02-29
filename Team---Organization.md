@@ -16,6 +16,7 @@
 
 * Code: Github
 * Wiki: Mainly Github. For more complex documents Google Docs and export to Github.
+* Communication: The team uses a group chat (Telegram). Github commits are automatically pushed to the chat.
 * Testing: `???`
 * Continuous Integration: `???`
 * Meetings: At least weekly Scrum on mondays
