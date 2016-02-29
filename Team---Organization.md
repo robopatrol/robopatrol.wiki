@@ -12,7 +12,15 @@
 | Jonathan Werren | Member |
 | André Stocker | Member |
 
-# Team Guidelines
+## Organization
+
+* Code: Github
+* Wiki: Mainly Github. For more complex documents Google Docs and export to Github.
+* Testing: `???`
+* Continuous Integration: `???`
+* Meetings: At least weekly Scrum on mondays
+
+## Guidelines
 
 * Code changes are peer-reviewed
  * Create Pull requests
