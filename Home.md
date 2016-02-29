@@ -6,14 +6,11 @@
 2. A robot must obey orders given it by human beings except where such orders would conflict with the First Law.
 3. A robot must protect its own existence as long as such protection does not conflict with the First or Second Law.
 
-
-# Technologies & Tools
+## Technologies & Tools
 
 * Hardware: TurtleBot 2 (http://www.turtlebot.com/)
-* TurtleBot runs on ROS (http://wiki.ros.org/)
+* TurtleBot runs Ubuntu with ROS (http://wiki.ros.org/)
 * Programming Language: Python (IDE: PyCharm)
-* Documentation: Google Drive
-
 
 # Install
 1. Install ROS for Ubuntu (experimental instructions available for OSX): http://wiki.ros.org/indigo/Installation/Ubuntu
@@ -28,25 +25,25 @@
  echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
  ```
 
-# Run
+## Run
 
-##ROS:
+### ROS
 
 ```bash
 roscore
 ```
 
-##Turtle Simulation:
+### Turtle Simulation:
 
 ```bash
 rosrun turtlesim turtlesim_node
 ```
 
-##[Stage Simulation] (http://wiki.ros.org/turtlebot_stage/Tutorials/indigo/Bring%20up%20TurtleBot%20in%20stage):
+### [Stage Simulation] (http://wiki.ros.org/turtlebot_stage/Tutorials/indigo/Bring%20up%20TurtleBot%20in%20stage):
 
 ```roslaunch turtlebot_stage turtlebot_in_stage.launch```
 
-##[Gazebo Simulation] (http://wiki.ros.org/turtlebot_gazebo/Tutorials/indigo/Gazebo%20Bringup%20Guide)
+### [Gazebo Simulation] (http://wiki.ros.org/turtlebot_gazebo/Tutorials/indigo/Gazebo%20Bringup%20Guide)
 
 Preparation: install additional deps
 
@@ -68,6 +65,6 @@ source devel/setup.bash
 rosrun robopatrol main.py
 ```
 
-## Tutorials/Sample Codes
+### Tutorials/Sample Codes
 
 https://github.com/markwsilliman/turtlebot
