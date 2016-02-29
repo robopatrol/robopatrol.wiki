@@ -15,4 +15,4 @@
 # Team Guidelines
 
 * Code changes are peer-reviewed
-** Create Pull requests
+ * Create Pull requests
