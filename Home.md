@@ -51,13 +51,21 @@ In an additional terminal, start the keyboard control:
 ```roslaunch turtlebot_teleop keyboard_teleop.launch```
 
 ##Robo patrol:
-(change into your workspace folder, e.g. ```cd /RoboPatrol ``` )
+Change into your workspace folder/git root, e.g. ```cd /RoboPatrol ```
+
+Build and execute robopatrol:
 
 ```bash
 catkin_make
 source devel/setup.bash
 rosrun robopatrol main.py
 ```
+Or run the script:
+
+```bash
+python src/robopatrol/src/scripts/main.py
+```
+
 
 ### Tutorials/Sample Codes
 
