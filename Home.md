@@ -47,8 +47,10 @@ Preparation: install additional deps
 Start Gazebo
 ```roslaunch turtlebot_gazebo turtlebot_world.launch  ```
 
-In an additional terminal, start the keyboard control:
+To control the bot, either: 
+* In an additional terminal, start the keyboard control:
 ```roslaunch turtlebot_teleop keyboard_teleop.launch```
+* Or start our own, as described below
 
 ##Robo patrol:
 Change into your workspace folder/git root, e.g. ```cd /RoboPatrol ```
