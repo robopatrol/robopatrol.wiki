@@ -55,19 +55,25 @@ To control the bot, either:
 ##Robo patrol:
 Change into your workspace folder/git root, e.g. ```cd /RoboPatrol ```
 
-Build and execute robopatrol:
+### Build and execute robopatrol:
 
 ```bash
 catkin_make
 source devel/setup.bash
-rosrun robopatrol main.py
+rosrun robopatrol robopatrol
 ```
 Or run the script:
 
 ```bash
-python src/robopatrol/src/scripts/main.py
+python src/robopatrol/scripts/robopatrol
 ```
 
+### Running the tests
+
+```sh
+source devel/setup.bash
+catkin_make run_tests
+```
 
 ### Tutorials/Sample Codes
 
