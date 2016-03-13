@@ -18,9 +18,8 @@
 * Issues & Planning: [YouTrack](https://robopatrol.myjetbrains.com/)
 * Wiki: Mainly Github. For more complex documents, use Google Docs and export to Github.
 * Communication: The team uses a group chat (Telegram). Github commits are automatically pushed to the chat.
-* Testing: `???`
-* Continuous Integration: `???`
-* Meetings: At least weekly Scrum on Mondays
+* Testing / Continuous Integration: [Travis CI](https://travis-ci.org/DeeVeX/Robo-Patrol)
+* Meetings: At least one weekly scrum on Mondays. Retro/Planning between sprints.
 
 ### YouTrack
 YouTrack by JetBrains is used for Issue Tracking and Scrum support. Link: https://robopatrol.myjetbrains.com/
