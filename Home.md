@@ -74,6 +74,11 @@ python src/robopatrol/scripts/robopatrol
 source devel/setup.bash
 catkin_make run_tests
 ```
+Run tests with code coverage:
+
+```sh
+./devel/env.sh nosetests --where=src/robopatrol --with-coverage --cover-erase --cover-package=robopatrol
+```
 
 ### Tutorials/Sample Codes
 
