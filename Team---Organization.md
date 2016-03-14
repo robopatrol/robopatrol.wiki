@@ -29,6 +29,10 @@ To login, please click the Github icon on the bottom of the login screen to use 
 **Tip:** Create Dashboard widget with your assigned issues, or issues where you're helping: 
 On the dashboard, add a 'Issues' widget, as search query use: `#{Assigned to me} or Helper: me`
 
+#### How to reference issue in git commit
+
+[some comment text] #issueID <command_1> [command_2] ... [command_n]
+
 ## Guidelines
 
 * Code changes are peer-reviewed.
