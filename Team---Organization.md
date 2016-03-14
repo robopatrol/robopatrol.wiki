@@ -32,5 +32,5 @@ On the dashboard, add a 'Issues' widget, as search query use: `#{Assigned to me}
 ## Guidelines
 
 * Code changes are peer-reviewed.
- * Author creates pull request.
+ * Author creates pull request. ([Github documentation](https://help.github.com/categories/collaborating-on-projects-using-issues-and-pull-requests/))
  * Any other team member can merge pull requests.
