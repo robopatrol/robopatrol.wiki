@@ -1,14 +1,10 @@
 # Project Setup
 
-Create a catkin workspace (e.g. in you home directory):
+Create a catkin workspace (e.g. in you home directory) and clone the robopatrol github repository into the src-folder of your catkin workspace
 ```sh
 mkdir -p catkin_ws/src
 cd catkin_ws
 catkin_init_workspace ./src
-```
-
-Clone the robopatrol github repository into the src-folder of your catkin workspace
-```sh
 git clone git@github.com:DeeVeX/Robo-Patrol.git src/robopatrol
 ```
 
