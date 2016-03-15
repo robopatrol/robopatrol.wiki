@@ -4,7 +4,7 @@
 
 # ROS Computation Graph Architecture
 
-roscore provides name service to all registred nodes.
+roscore provides name service to all registered nodes.
 Nodes store arbitrary data structures on the parameter server.
 
 Communication between nodes via topics (message streams) is asynchronous.
