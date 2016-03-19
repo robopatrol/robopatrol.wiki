@@ -4,12 +4,12 @@
 * [[Vision (Software Guidebook)|Vision-(Software-Guidebook)]]
 * [[Architecture-V1]]
 
-# Development
+## Development
 
 * [[Installation]]
 * [[Project-Setup]]
 
-# Planning
+## Planning
 
 * Sprint 0
   * [[Retro|Sprint-0-Retro]]
