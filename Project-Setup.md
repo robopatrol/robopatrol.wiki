@@ -8,13 +8,25 @@ catkin_init_workspace ./src
 git clone git@github.com:DeeVeX/Robo-Patrol.git src/robopatrol
 ```
 
-# Build packages
+# Build packages & Run robopatrol
 
 To build all packages in the catkin workspace, change into your catkin_ws folder and run
 
 ```sh
 catkin_make
 ```
+Source your setup shell file
+
+```sh
+source devel/setup.bash
+```
+
+Now, you can run robopatrol
+
+```sh
+rosrun robopatrol robopatrol
+```
+This executes the script file ```scripts/robopatrol```
 
 # Running the tests
 
