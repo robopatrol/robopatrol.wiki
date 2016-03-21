@@ -21,4 +21,5 @@ Kobuki also provides an out-of-the-box-function "autoDockingGoal" if the robot i
 
 
 **Source**
+
 [http://wiki.ros.org/kobuki/Tutorials/Testing%20Automatic%20Docking](http://wiki.ros.org/kobuki/Tutorials/Testing%20Automatic%20Docking)
