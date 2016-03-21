@@ -8,6 +8,7 @@
 
 * [[Installation]]
 * [[Project-Setup]]
+* [[Package Dependencies|Package-dependencies]]
 
 ## Planning
 
