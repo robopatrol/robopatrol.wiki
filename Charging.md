@@ -1,12 +1,10 @@
 Charging of a Turtlebot is done via Kobuki Framework. Using Kobuki, it is also possible to charge not only the robot but also the connected notebook. The actual charging count of the computer and the robot can be read via publisher / subscriber:
 
-Notebook charging percentage:
-
+Notebook charging percentage:\n
 ```Import files: smart_battery_message.msg
 **Topic:** /laptop_charge```
 
-Robot charging percentage:
-
+Robot charging percentage:`\n`
 ```Import file:kobuki_msg.msg
 Topic: /mobile_base/sensors/core```
 
