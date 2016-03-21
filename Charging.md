@@ -2,7 +2,7 @@ Charging of a Turtlebot is done via Kobuki Framework. Using Kobuki, it is also p
 
 Notebook charging percentage:
 ```**Import file:** smart_battery_message.msg
-```**Topic:** /laptop_charge
+**Topic:** /laptop_charge```
 
 Robot charging percentage:
 ```**Import file:** kobuki_msg.msg
