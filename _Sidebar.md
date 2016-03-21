@@ -9,6 +9,7 @@
 * [[Installation]]
 * [[Project-Setup]]
 * [[Package Dependencies|Package-dependencies]]
+* [[Charging]]
 
 ## Planning
 
