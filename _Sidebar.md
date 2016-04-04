@@ -16,3 +16,6 @@
 * Sprint 0
   * [[Retro|Sprint-0-Retro]]
   * [[Review|Sprint-0-Review]]
+* Sprint 1
+  * [[Retro|Sprint-1-Retro]]
+  * [[Review|Sprint-1-Review]]
