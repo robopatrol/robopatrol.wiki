@@ -1,6 +1,10 @@
 # Findings
 
+**Start doing**
+- Make smaller tasks, so that more people can get involved.
+- 
 
+- Expert groups have not been found to be nescessary.
 
 # Input
 
@@ -46,4 +50,5 @@ External issues: No access to a real Turtlebot. Stuff takes longer.
 
 ## Lucas
 
+Start doing: More focus on artifacts and deliverable documentation.
 Start doing: Try to stick to "start/continue/stop doing" during retros, to get more actionable output.
