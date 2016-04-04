@@ -44,3 +44,8 @@ To run the tests for all packages and show test results, change into your catkin
 catkin_make run_tests
 catkin_test_results
 ```
+
+Run nosetest manually
+```sh
+nosetests --where src/robopatrol/
+```
