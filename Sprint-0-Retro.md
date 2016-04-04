@@ -1,4 +1,7 @@
-# Actions/Findings
+# Findings
+
+**Start Doing**
+
 * Reference YouTrack issues in commits
 * Try to have a second daily each week
 * Go through a workflow for commit, pull request, etc. together.
