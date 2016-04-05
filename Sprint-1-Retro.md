@@ -1,4 +1,18 @@
-# Findings
+# Update on Sprint 0 Retro Findings
+
+**Reference YouTrack issues in commits**
+
+The team is agrees, that this is useful. For the most part, commits do contain a reference to the issues.
+
+**Try to have a second daily each week**
+
+Hasn't worked out yet. Mainly because of timing issues. We will try again in Sprint 2.
+
+**Go through a workflow for commit, pull request, etc. together.**
+
+Commit/pull requests have been used everywhere it makes sense. The team is getting into the groove.
+
+# String 1 Retro Findings
 
 **Start doing**
 
@@ -11,7 +25,7 @@
 
 **Other**
 
-- Expert groups have not been found to be nescessary.
+- Formalizing experts/specialists has been discussed, but so far this has not been found to be nescessary.
 
 # Input
 
