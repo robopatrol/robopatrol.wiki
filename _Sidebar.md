@@ -1,7 +1,7 @@
 # [[Robo-Patrol|Home]]
 
 * [[Team Organization|Team-Organization]]
-* [[Vision (Software Guidebook)|Vision-(Software-Guidebook)]]
+* [[Software Guidebook|Software-Guidebook]]
 * [[Architecture-V1]]
 
 ## Development
