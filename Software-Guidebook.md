@@ -1,28 +1,48 @@
 # The vision of Robo-Patrol
 
-Back in 1921 the young Czech writer Karl Čapek invented not just a word, but an idea to change the lives of all men to come: the robot.
-Literally meaning “hard work”, the robot was thought to do any task given.
-In the following years robots revolutionized nearly every industrial business and lived up to his legacy. But, there were also other interpretations of a robot. The machines should rather be autonomous, friendly and serve the personal needs of his masters. While this sounds more like modern slavery, a robot should be the new best friend of men. This exactly where Robo-Patrol comes into play.
+Robo-Patrol is a multirole, adaptive little robot helper for anybody's household. He maps the layout of his family's house by itself as he curiously explores his surroundings. He ventures out on his patrols, checking if everything is as expected. Especially useful when nobody is home.
 
-A Robo-Patrol bot is a multirole, adaptive little helper in everybody's household. He maps the layout of his family's house by itself as he is curiously, exploring his surrounding. Whenever he feels like it is needed, he ventures out into the wilds of his home, checking if everything is as expected and his beloved folks are alright. Like man's best friend of yesteryear, one could also give him orders that he will obey... if he feels like it. If one treats himself right, he might also serve you some cold beverages.
-But no just that, the little bugger is also smart! With built-in face recognition he knows exactly which room belongs to whom in the house. Making dispatching letters and packages a breeze.
-One thing a Robo-Patrol bot can’t do is to take over the world. Because that is not what friends usually do. Probably.
+Robo-Patrol connects to your WiFi network and provides an easy-to-use interface on any device. Pictures, live video, and patrol reports are only a click or tap away.
+
+# Goals and Functionality
+
+> TODO: Link to user-stories here...
+
+Our goal is to create a fun robot-companion that requires very little configuration, and can be used by anyone with a web browser.
 
 ## Features
-- The robot can automatically map his surroundings and create patrolling routes and schedules
-- Continuously the map is kept up-to-date
 
-For more advanced features, there's an interactive UI, where a user can:
+- Robo-Patrol can automatically explore and map his surroundings.
+- The robot creates automatically generates patrolling routes and schedules.
+- Continuously, the map is kept up-to-date as changes are detected during patrolling.
+
+For more advanced features, there's an interactive UI, where the user can:
 - edit the robots patrolling schedules
-- view what happened in past patrols
+- view reports that show what happened in previous patrols
 - capture photos or videos during the patrol
 - set patrol routes manually
 
+# Context
+
+The hardware basis for Robo-Patrol is the Roomba-like [Turtlebot](http://www.turtlebot.com). The bot runs [ROS (Robot Operating System)](http://www.ros.org), an Ubuntu-based collection of tools and frameworks for robotics.
+
+Our Robo-Patrol project has two main tasks:
+* Interface with ROS to control the robots movements, camera, and other built-in hardware.
+* Provide a user-facing application that provides information and configuration options.
+
+# Quality Attributes
+
+> TODO
+
 # Architecture
 
-The main parts of the application run on the Turtlebot's Ubuntu machine. The robot is controlled using modules called ROS (Robot OS) "nodes". A static web-servers serves an JavaScript based web-application that provides all GUI-based features to the end-user.
+The main parts of the application run on the Turtlebot's Ubuntu machine:
+* The robot is controlled using modules called ROS (Robot OS) "nodes".
+* A static web-server serves an JavaScript based web-application that provides all GUI-based features for the end-user.
 
 ![Architecture](img/Architecture.png)
+
+Usability and easy set-up is an integral part of the products vision. Only a WiFi connection for the robot and a web browser are required to use Robo-Patrol.
 
 ## ROS Architecture Details
 
@@ -33,3 +53,7 @@ Communication between nodes via topics (message streams) is asynchronous.
 Services are synchronous remote procedure calls.
 
 ![ROS Computation Graph Architecture](https://github.com/DeeVeX/Robo-Patrol/blob/master/ROSComputationGraph.png)
+
+# Deployment
+
+> TODO: How to install all software components onto a Turtlebot?
