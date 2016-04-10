@@ -22,7 +22,7 @@ For more advanced features, there's an interactive UI, where a user can:
 
 The main parts of the application run on the Turtlebot's Ubuntu machine. The robot is controlled using modules called ROS (Robot OS) "nodes". A static web-servers serves an JavaScript based web-application that provides all GUI-based features to the end-user.
 
-![Architecture](../img/Architecture.png)
+![Architecture](img/Architecture.png)
 
 ## ROS Architecture Details
 
