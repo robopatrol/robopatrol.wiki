@@ -24,3 +24,12 @@ The main parts of the application run on the Turtlebot's Ubuntu machine. The rob
 
 ![Architecture](../img/Architecture.png)
 
+## ROS Architecture Details
+
+A name service provides access to all registered nodes.
+Nodes store arbitrary data structures on the parameter server.
+
+Communication between nodes via topics (message streams) is asynchronous.
+Services are synchronous remote procedure calls.
+
+![ROS Computation Graph Architecture](https://github.com/DeeVeX/Robo-Patrol/blob/master/ROSComputationGraph.png)
