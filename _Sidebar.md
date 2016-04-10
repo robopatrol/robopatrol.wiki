@@ -2,7 +2,6 @@
 
 * [[Team Organization|Team-Organization]]
 * [[Software Guidebook|Software-Guidebook]]
-* [[Architecture-V1]]
 
 ## Development
 
