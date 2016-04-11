@@ -53,6 +53,8 @@ Usability and easy set-up is an integral part of the products vision. Only a WiF
 
 ## ROS Architecture Details
 
+The ROS bridge is the main interface for our application. It provides access to ROS functionality modules (called "nodes"). The communication runs on WebSockets. This can be integrated into our JavaScript application using the (roslib)[http://wiki.ros.org/roslib].
+
 A name service provides access to all registered nodes.
 Nodes store arbitrary data structures on the parameter server.
 
