@@ -12,29 +12,31 @@
 | Jonathan Werren | Member ||
 | André Stocker | Member ||
 
-## Organization
+## Organization and Tools
 
-* Code: [Github](https://github.com/DeeVeX/Robo-Patrol)
-* Issues & Planning: [YouTrack](https://robopatrol.myjetbrains.com/)
-* Wiki: Mainly Github. For more complex documents, use Google Docs and export to Github.
-* Communication: The team uses a group chat (Telegram). Github commits are automatically pushed to the chat.
+### Code & CI Tools
+
+* Code: [Github](https://github.com/robopatrol)
+* Developer Documentation: Committed Markdown files, versioned inside the respective code repository.
 * Testing / Continuous Integration: [Travis CI](https://travis-ci.org/DeeVeX/Robo-Patrol)
+
+### Planning Tools
+
+* Issues & Scrum Board: [YouTrack](https://robopatrol.myjetbrains.com/)
+* Documentation: Github Wiki. For more complex documents, we use Google Docs and export the results to Github.
+* Communication: The team uses a group chat (Telegram). Github commits are automatically pushed to the chat.
 * Meetings: At least one weekly scrum on Mondays. Retro/Planning between sprints.
+* For planing poker and retro sessions, we use a simple web-based tool called [Pointing Poker](https://www.pointingpoker.com).
 
 ### YouTrack
-YouTrack by JetBrains is used for Issue Tracking and Scrum support. Link: https://robopatrol.myjetbrains.com/
+
+YouTrack by JetBrains is used for issue tracking and Scrum support. Link: https://robopatrol.myjetbrains.com/
 
 To login, please click the Github icon on the bottom of the login screen to use your Github credentials.
 
 **Tip:** Create Dashboard widget with your assigned issues, or issues where you're helping: 
 On the dashboard, add a 'Issues' widget, as search query use: `#{Assigned to me} or Helper: me`
 
-#### How to reference issue in git commit
+#### How to reference issues in git commit messages
 
-[some comment text] #issueID <command_1> [command_2] ... [command_n]
-
-## Guidelines
-
-* Code changes are peer-reviewed.
- * Author creates pull request. ([Github documentation](https://help.github.com/categories/collaborating-on-projects-using-issues-and-pull-requests/))
- * Any other team member can merge pull requests.
+`[some comment text] #issueID <command_1> [command_2] ... [command_n]`
