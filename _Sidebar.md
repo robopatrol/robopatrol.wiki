@@ -12,6 +12,8 @@
 
 ## Planning
 
+[[Impediment Backlog|Impediment-Backlog]]
+
 * Sprint 0
   * [[Retro|Sprint-0-Retro]]
   * [[Review|Sprint-0-Review]]
