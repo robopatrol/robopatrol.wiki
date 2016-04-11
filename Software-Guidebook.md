@@ -51,6 +51,8 @@ The main parts of the application run on the Turtlebot's Ubuntu machine:
 
 Usability and easy set-up is an integral part of the products vision. Only a WiFi connection for the robot and a web browser are required to use Robo-Patrol.
 
+Our web server stores information such as maps, patrol schedules, images, etc.
+
 ## ROS Architecture Details
 
 The ROS bridge is the main interface for our application. It provides access to ROS functionality modules (called "nodes"). The communication runs on WebSockets. This can be integrated into our JavaScript application using the (roslib)[http://wiki.ros.org/roslib].
