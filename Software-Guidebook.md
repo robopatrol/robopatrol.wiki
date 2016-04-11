@@ -34,6 +34,13 @@ Our Robo-Patrol project has two main tasks:
 
 > TODO
 
+# Principles
+
+* All code changes are peer-reviewed.
+ * Author creates pull request. ([GitHub documentation](https://help.github.com/categories/collaborating-on-projects-using-issues-and-pull-requests/))
+ * Any other team member can approve and/or merge pull requests.
+* Documentation (especially developer documentation) should always be kept up-to-date.
+
 # Architecture
 
 The main parts of the application run on the Turtlebot's Ubuntu machine:
