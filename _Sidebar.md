@@ -9,7 +9,7 @@
 * [[Project-Setup]]
 * [[Package Dependencies|Package-dependencies]]
 * [[Charging]]
-* [[Build a map]]
+* [[Map the world]]
 
 ## Planning
 
