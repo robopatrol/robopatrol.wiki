@@ -51,7 +51,7 @@ The main parts of the application run on the Turtlebot's Ubuntu machine:
 
 Usability and easy set-up is an integral part of the products vision. Only a WiFi connection for the robot and a web browser are required to use Robo-Patrol.
 
-Our web server stores information such as maps, patrol schedules, images, etc.
+Our web server stores central information such as maps, patrol schedules, images, etc. It provides access to these resources to various other components via a REST interface.
 
 ## ROS Architecture Details
 
