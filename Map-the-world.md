@@ -15,7 +15,7 @@ Save the map to a bitmap file:
 
 # Explore and map with ROSBAG
 
-## Recording map data with rosbag
+## Recording map data
 
 1.  Start roscore
 
@@ -59,17 +59,17 @@ Save the map to a bitmap file:
     rosbag info robopatrol.bag
     ```
 
-## Building Maps
+## Building the map
 
 7.  Terminate Gazebo Simulator and RViz before you continue.
 
-8.  Set the parameter.
+8.  Set the ROS parameter 'simulation time':
 
     ```sh
     rosparam set use_sim_time true
     ```
 
-9.  Start gmapping.
+9.  Start gmapping:
 
     ```sh
     rosrun gmapping slam_gmapping
