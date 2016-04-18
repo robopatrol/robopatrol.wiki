@@ -5,7 +5,7 @@
    source devel/setup.bash
    roslaunch robopatrol mapping.launch
    ```
-This launches Gazebo Simulator and gmapping SLAM. Teleoperate the turtlebot. Gmapping reads the scan and tf messages.
+This launches Gazebo Simulator and gmapping SLAM. Teleoperate the turtlebot. Gmapping registers scan and tf messages.
 
 Save the map to a bitmap file:
    ```sh
