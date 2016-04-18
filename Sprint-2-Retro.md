@@ -7,7 +7,7 @@ Tasks for this sprint have been planned with this in mind, and it has worked wel
 
 We had the stand-ups via Telegram on Saturday mornings where each member quickly stated what they worked on during the week and what they were planning to do until Monday. Having it just in text helped to keep it short and concise. 
 
-# String 1 Retro Findings
+# Sprint 2 Retro Findings
 
 **Start doing**
 
