@@ -22,3 +22,5 @@
 * Sprint 1
   * [[Retro|Sprint-1-Retro]]
   * [[Review|Sprint-1-Review]]
+* Sprint 2
+  * [[Retro|Sprint-2-Retro]]
