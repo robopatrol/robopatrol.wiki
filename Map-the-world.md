@@ -1,4 +1,21 @@
-# Recording map data with rosbag
+# SLAM with Robopatrol mapping.launch
+
+   ```sh
+   cd ~/catkin_ws
+   source devel/setup.bash
+   roslaunch robopatrol mapping.launch
+   ```
+This launches Gazebo Simulator and gmapping SLAM. Teleoperate the turtlebot. Gmapping reads the scan and tf messages.
+
+Save the map to a bitmap file:
+   ```sh
+   cd ~/catkin_ws/src/robopatrol/src/slam
+   python createMap.py
+   ```
+
+# Explore and map with ROSBAG
+
+## Recording map data with rosbag
 
 1.  Start roscore
 
@@ -42,7 +59,7 @@
     rosbag info robopatrol.bag
     ```
 
-# Building Maps
+## Building Maps
 
 7.  Terminate Gazebo Simulator and RViz before you continue.
 
