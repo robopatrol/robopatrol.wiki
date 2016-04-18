@@ -2,6 +2,7 @@
 
 * [[Team Organization|Team-Organization]]
 * [[Software Guidebook|Software-Guidebook]]
+* [[GUI / Design|GUI-Design]]
 
 ## Development
 
