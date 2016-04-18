@@ -24,3 +24,4 @@
   * [[Review|Sprint-1-Review]]
 * Sprint 2
   * [[Retro|Sprint-2-Retro]]
+  * [[Review|Sprint-2-Review]]
