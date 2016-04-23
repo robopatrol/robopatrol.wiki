@@ -63,7 +63,7 @@ Nodes store arbitrary data structures on the parameter server.
 Communication between nodes via topics (message streams) is asynchronous.
 Services are synchronous remote procedure calls.
 
-![ROS Computation Graph Architecture](https://github.com/DeeVeX/Robo-Patrol/blob/master/ROSComputationGraph.png)
+![ROS Computation Graph Architecture](img/ROSComputationGraph.png)
 
 # Deployment
 
