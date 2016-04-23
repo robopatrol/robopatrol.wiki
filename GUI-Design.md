@@ -1,10 +1,10 @@
 ##Home screen
-![home](https://github.com/robopatrol/robopatrol/blob/master/home.JPG)
+![home](https://github.com/robopatrol/robopatrol-webapp/tree/master/img/UIDS/home.JPG)
 ##Last patrol iconography
-![last patrol iconography](https://github.com/robopatrol/robopatrol/blob/master/lastPatrolIcons.JPG)
+![last patrol iconography](https://github.com/robopatrol/robopatrol-webapp/tree/master/img/UIDS/lastPatrolIcons.JPG)
 ##Actual status iconography
-![actual status iconography](https://github.com/robopatrol/robopatrol/blob/master/acutalIcons.JPG)
+![actual status iconography](https://github.com/robopatrol/robopatrol-webapp/tree/master/img/UIDS/acutalIcons.JPG)
 ##Mange patrol
-![manage patrol](https://github.com/robopatrol/robopatrol/blob/master/managePatrol.JPG)
+![manage patrol](https://github.com/robopatrol/robopatrol-webapp/tree/master/img/UIDS/managePatrol.JPG)
 ##Settings
-![settings](https://github.com/robopatrol/robopatrol/blob/master/settings.JPG)
+![settings](https://github.com/robopatrol/robopatrol-webapp/tree/master/img/UIDS/settings.JPG)
