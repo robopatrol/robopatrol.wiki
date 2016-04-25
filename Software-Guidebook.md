@@ -37,11 +37,17 @@ Our Robo-Patrol project has two main tasks:
 # Principles
 
 * All code changes shall be peer-reviewed.
- * Author creates pull request. ([GitHub documentation](https://help.github.com/categories/collaborating-on-projects-using-issues-and-pull-requests/))
- * Any other team member can approve and/or merge pull requests.
+  * Author creates pull request. ([GitHub documentation](https://help.github.com/categories/collaborating-on-projects-using-issues-and-pull-requests/))
+  * Any other team member can approve and/or merge pull requests.
 * Documentation (especially developer documentation) shall always be kept up-to-date.
-* Code shall be covered by unit tests whenever possible. (This has proven to be a challenge when interfacing with Robot-APIs directly.)
 * All pull requests shall run a successful build on the Continuous Integration server.
+
+## Testing
+
+Testing has proven to be a challenge when interfacing with Robot-APIs directly.
+
+* Code shall be covered by unit tests whenever possible.
+* Because physical robot hardware is not always available, end-to-end robot tests are performed on the simulator. We have arranged periodical meeting where access to an actual robot is possible.
 
 # Architecture
 
