@@ -36,10 +36,12 @@ Our Robo-Patrol project has two main tasks:
 
 # Principles
 
-* All code changes are peer-reviewed.
+* All code changes shall be peer-reviewed.
  * Author creates pull request. ([GitHub documentation](https://help.github.com/categories/collaborating-on-projects-using-issues-and-pull-requests/))
  * Any other team member can approve and/or merge pull requests.
-* Documentation (especially developer documentation) should always be kept up-to-date.
+* Documentation (especially developer documentation) shall always be kept up-to-date.
+* Code shall be covered by unit tests whenever possible. (This has proven to be a challenge when interfacing with Robot-APIs directly.)
+* All pull requests shall run a successful build on the Continuous Integration server.
 
 # Architecture
 
