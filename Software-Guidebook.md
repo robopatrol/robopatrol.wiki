@@ -44,16 +44,29 @@ Our Robo-Patrol project has two main tasks:
 # Architecture
 
 The main parts of the application run on the Turtlebot's Ubuntu machine:
-* The robot is controlled using modules called ROS (Robot OS) "nodes".
-* A static web-server serves an JavaScript based web-application that provides all GUI-based features for the end-user.
+* A REST server acts as the central storage of configuration and other shared resources. ([Repository](https://github.com/robopatrol/robopatrol-server))
+* A static web-server serves an JavaScript based client-side web application that provides all GUI-based features for the end-user. ([Repository](https://github.com/robopatrol/robopatrol-webapp))
+* The robot is controlled using Python modules called ROS Nodes (Robot OS Nodes). ([Repository](https://github.com/robopatrol/robopatrol))
 
 ![Architecture](img/Architecture.png)
 
 Usability and easy set-up is an integral part of the products vision. Only a WiFi connection for the robot and a web browser are required to use Robo-Patrol.
 
-Our web server stores central information such as maps, patrol schedules, images, etc. It provides access to these resources to various other components via a REST interface.
+## REST Server
 
-## ROS Architecture Details
+The REST server stores central resources such as maps, patrol schedules, images, etc.
+
+The Java-based technology stack of the REST server consists of:
+* Java SE based embedded HTTP server. No Java application server is used, which facilitates development and deployment.
+* [`Jersey`](https://jersey.java.net) implementation of the [`JAX-RS`](https://jax-rs-spec.java.net) specification.
+* [`MOXy`](https://jersey.java.net/documentation/latest/media.html#json.moxy) as a POJO to JSON mapper. All REST resources all modeled in Java and JSON can be generated automatically.
+* [`MapDB`](http://www.mapdb.org) as a fast and lean storage layer. The use of the `java.util.Map`-Interface as the API to the persistent storage layer is very interesting and has proven be a very effective at covering our needs.
+
+## Client Web Application
+
+`TODO`
+
+## ROS Bridge and Nodes
 
 The ROS bridge is the main interface for our application. It provides access to ROS functionality modules (called "nodes"). The communication runs on WebSockets. This can be integrated into our JavaScript application using the (roslib)[http://wiki.ros.org/roslib].
 
@@ -68,3 +81,5 @@ Services are synchronous remote procedure calls.
 # Deployment
 
 > TODO: How to install all software components onto a Turtlebot?
+
+* The REST server is packaged as a `.zip`. Inside the archive there are `.jar` files and shell scripts to launch the server application.
