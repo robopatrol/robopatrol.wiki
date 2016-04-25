@@ -57,10 +57,10 @@ Usability and easy set-up is an integral part of the products vision. Only a WiF
 The REST server stores central resources such as maps, patrol schedules, images, etc.
 
 The Java-based technology stack of the REST server consists of:
-* Java SE based embedded HTTP server. No Java application server is used, which facilitates development and deployment.
+* Java SE based embedded HTTP server, provided by [`com.sun.net.httpserver`](https://docs.oracle.com/javase/8/docs/jre/api/net/httpserver/spec/com/sun/net/httpserver/package-summary.html). No Java application server is used, which facilitates development and deployment.
 * [`Jersey`](https://jersey.java.net) implementation of the [`JAX-RS`](https://jax-rs-spec.java.net) specification.
 * [`MOXy`](https://jersey.java.net/documentation/latest/media.html#json.moxy) as a POJO to JSON mapper. All REST resources all modeled in Java and JSON can be generated automatically.
-* [`MapDB`](http://www.mapdb.org) as a fast and lean storage layer. The use of the `java.util.Map`-Interface as the API to the persistent storage layer is very interesting and has proven be a very effective at covering our needs.
+* [`MapDB`](http://www.mapdb.org) as a fast and lean storage layer. The use of the `java.util.Map` interface as the API to the persistent storage layer is very interesting and has proven be very effective at covering the needs of this project.
 
 ## Client Web Application
 
