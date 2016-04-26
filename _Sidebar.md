@@ -6,7 +6,7 @@
 
 ## Development
 
-* [[Installation]]
+* [Installation](https://github.com/robopatrol/robopatrol/blob/master/docs/installation.md)
 * [[Project-Setup]]
 * [[Package Dependencies|Package-dependencies]]
 * [[Charging]]
