@@ -6,7 +6,7 @@
 
 ## Development
 
-* [Installation](https://github.com/robopatrol/robopatrol/blob/master/docs/installation.md)
+* [_ROS Installation_](https://github.com/robopatrol/robopatrol/blob/master/docs/installation.md)
 * [[Project-Setup]]
 * [[Package Dependencies|Package-dependencies]]
 * [[Charging]]
