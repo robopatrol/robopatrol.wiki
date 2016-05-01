@@ -12,4 +12,4 @@ The ROS node can be started individually by running the command:
    rosrun robopatrol autonomousPatrol
    ```
 
-If you want to use roslaunch programmatically have a look at [http://docs.ros.org/indigo/api/roslaunch/html/].
+If you want to use roslaunch programmatically have a look at the [API](http://docs.ros.org/indigo/api/roslaunch/html/).
