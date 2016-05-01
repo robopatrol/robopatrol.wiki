@@ -1,6 +1,6 @@
 # Autonomous Patrol
 
-Launch the patrol and explore the map
+Launch the patrol and explore the map:
    ```sh
    cd ~/catkin_ws
    source devel/setup.bash
