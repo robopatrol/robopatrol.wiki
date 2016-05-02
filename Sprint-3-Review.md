@@ -1,4 +1,4 @@
-During Sprint 3 these major goals were achieved:
+# During Sprint 3 these major goals were achieved:
 
 * `roboparol-server` (REST), and `robopatrol` (ROS nodes) were integrated into `robopatrol-webapp`.
   * The Turtlebot is visible on a map in the user interface.
@@ -6,3 +6,7 @@ During Sprint 3 these major goals were achieved:
 * Autonomous driving (core feature) was vastly improved and has reached usable form.
 * Proof-of-Concept Docker support was implemented for `robopatrol` and `robopatrol-server`.
 
+# Story Points
+
+Done: 22
+Velocity: 11/week
