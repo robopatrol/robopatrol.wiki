@@ -8,5 +8,8 @@
 
 # Story Points
 
-Done: 22
-Velocity: 11/week
+Done: 22 SP
+
+Not Done: 8 SP
+
+Velocity: 11 SP/week
