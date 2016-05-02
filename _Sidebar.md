@@ -8,8 +8,6 @@
 
 * [_ROS Installation_](https://github.com/robopatrol/robopatrol/blob/master/docs/installation.md)
 * [_Project Setup_](https://github.com/robopatrol/robopatrol/blob/master/docs/project-setup.md)
-
-
 * [[Charging]]
 * [[Map the world]]
 
