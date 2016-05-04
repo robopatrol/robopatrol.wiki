@@ -10,6 +10,7 @@
 * [_Project Setup_](https://github.com/robopatrol/robopatrol/blob/master/docs/project-setup.md)
 * [[Charging]]
 * [[Map the world]]
+* [[Scheduler]]
 
 ## Planning
 
