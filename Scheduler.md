@@ -3,8 +3,9 @@ In order to use the Scheduler you need to resolve some python dependencies.
 
 Add the robopatrol repository
 This is only required to resolve system-dependencies (Python specific dependencies):<br>
-Create the file: `/etc/ros/rosdep/sources.list.d/10-robopatrol.list` having the following content<br>
-```yaml https://raw.githubusercontent.com/robopatrol/rosdistro/master/rosdep/python.yaml```
+```sh
+sudo sh -c "echo \"yaml https://raw.githubusercontent.com/robopatrol/rosdistro/master/rosdep/python.yaml\" > /etc/ros/rosdep/sources.list.d/10-robopatrol.list"
+```
 
 Update your rosdep repository cache:<br>
 ```sh
