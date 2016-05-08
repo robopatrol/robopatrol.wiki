@@ -24,7 +24,14 @@ Now you should be able to resolve and install the dependencies declared in the [
 rosdep install robopatrol
 ```
 
-Since the apscheduler has a broken pip package, we have to install it from source:
+<br>
+Since the apscheduler has a broken pip package, we have to install it from source:<br>
+Upgrade pip first...
+```sh
+sudo pip install -U pip
+hash -r
+```
+...and install the scheduler:
 ```sh
 sudo pip install git+https://github.com/agronholm/apscheduler.git
 ```
