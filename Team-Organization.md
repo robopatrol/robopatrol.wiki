@@ -3,7 +3,7 @@
 | Name | Function | Responsibilities |
 | --- | --- | --- |
 | Simon Schwarz | Product Owner ||
-| Lucas Neiva | Scrum Master ||
+| Lucas Neiva | Scrum Master | Docker ||
 | Marco Strobel | CTO | TurtleBot Nodes |
 | Dave Kramer | System Engineer ||
 | Stefanie Wehrle | Member | YouTrack |
