@@ -12,7 +12,7 @@
 | Jonathan Werren | Member ||
 | André Stocker | Member ||
 
-## Organization and Tools
+## Organisation and Tools
 
 ### Code & CI Tools
 
