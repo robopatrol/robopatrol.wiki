@@ -1,8 +1,14 @@
 # Robo-Patrol
 
+> Welcome to the Robo-Patrol Documentation-Wiki. You'll find all the information on these pages.
+
 ## Project Mgmt
 - [[Team-Organisation]]
 - [[Software-Guidebook]]
+
+### Planning
+- [[Sprints & Retrospectives & Reviews|Planning#sprints--retrospectives--reviews]]
+- [[Impediment Backlog|Planning#impediment-backlog]]
 
 ## Development
 - [[Charging]]
@@ -13,7 +19,3 @@
 
 ### Miscellaneous
 - [[Links & Materials & Tools]]
-
-## Planning
-- [[Sprints & Retrospectives & Reviews|Planning#sprints--retrospectives--reviews]]
-- [[Impediment Backlog|Planning#impediment-backlog]]
