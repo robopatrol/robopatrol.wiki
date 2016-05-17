@@ -12,6 +12,9 @@
 * [[Map the world]]
 * [[Scheduler]]
 * [[GUI / Design|GUI-Design]]
+
+## Miscellaneous
+
 * [[Links & Materials & Tools]]
 
 ## Planning
