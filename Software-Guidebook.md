@@ -1,3 +1,14 @@
+## Contents
+> Not fully completed chapters are written in _italic_
+
+- [[The vision of Robo-Patrol|software-guidebook#the-vision-of-robo-patrol]]
+- _[[Goals and Functionality|software-guidebook#goals-and-functionality]]_
+- [[Context|software-guidebook#context]]
+- _[[Quality Attributes|software-guidebook#quality-attributes]]_
+- [[Principles|software-guidebook#principles]]
+- _[[Architecture|software-guidebook#architecture]]_
+- _[[Deployment|software-guidebook#deployment]]_
+
 # The vision of Robo-Patrol
 
 Robo-Patrol is a multirole, adaptive little robot helper for anybody's household. He maps the layout of his family's house by itself as he curiously explores his surroundings. He ventures out on his patrols, checking if everything is as expected. Especially useful when nobody is home.
