@@ -3,7 +3,6 @@
 ## Project Mgmt
 * [[Team Organisation|Team-Organisation]]
 * [[Software Guidebook|Software-Guidebook]]
-* [[GUI / Design|GUI-Design]]
 
 ## Development
 
@@ -12,6 +11,7 @@
 * [[Charging]]
 * [[Map the world]]
 * [[Scheduler]]
+* [[GUI / Design|GUI-Design]]
 * [[Links & Materials & Tools]]
 
 ## Planning
