@@ -11,6 +11,7 @@
 * [[Charging]]
 * [[Map the world]]
 * [[Scheduler]]
+* [[Links & Materials & Tools]]
 
 ## Planning
 
