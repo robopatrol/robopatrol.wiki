@@ -10,6 +10,7 @@
 - [[Map the world]]
 - [[Scheduler]]
 - [[Autonomous-Patrol]]
+- [[Gui-Design]]
 
 ### Miscellaneous
 - [[Links & Materials & Tools]]
