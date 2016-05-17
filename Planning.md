@@ -5,7 +5,7 @@
 | [[Retrospective|Sprint-0-Retro]] | [[Retrospective|Sprint-1-Retro]] | [[Retrospective|Sprint-2-Retro]] | [[Retrospective|Sprint-3-Retro]] | tbd |
 | [[Review|Sprint-0-Review]] | [[Review|Sprint-1-Review]] | [[Review|Sprint-2-Review]] | [[Review|Sprint-3-Review]] | tbd |
 
-# Impedent Backlog
+# Impediment Backlog
 
 Identified | Progress? | Resolved?
 -----------|-------------|---------
