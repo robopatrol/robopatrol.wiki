@@ -3,7 +3,6 @@
 ## Project Mgmt
 - [[Team-Organisation]]
 - [[Software-Guidebook]]
-- [[Planning]]
 
 ## Development
 - [[Charging]]
@@ -14,3 +13,7 @@
 
 ### Miscellaneous
 - [[Links & Materials & Tools]]
+
+## Planning
+- [[Sprints & Retrospectives & Reviews|Planning#sprints--retrospectives--reviews]]
+- [[Impediment Backlog|Planning#impediment-backlog]]
