@@ -4,6 +4,11 @@
 * [[Team Organisation|Team-Organisation]]
 * [[Software Guidebook|Software-Guidebook]]
 
+### Planning
+
+* [[Sprints & Retrospectives & Reviews|planning#sprints--retrospecives--reviews]]
+* [[Impediment Backlog|planning#impediment-backlog]]
+
 ## Development
 
 * [_ROS Installation_](https://github.com/robopatrol/robopatrol/blob/master/docs/installation.md)
@@ -13,11 +18,6 @@
 * [[Scheduler]]
 * [[GUI / Design|GUI-Design]]
 
-## Miscellaneous
+### Miscellaneous
 
 * [[Links & Materials & Tools]]
-
-## Planning
-
-* [[Sprints & Retrospectives & Reviews|planning#sprints--retrospecives--reviews]]
-* [[Impediment Backlog|planning#impediment-backlog]]
