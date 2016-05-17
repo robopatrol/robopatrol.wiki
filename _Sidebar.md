@@ -1,6 +1,6 @@
 # [[Robo-Patrol|Home]]
 
-* [[Team Organization|Team-Organization]]
+* [[Team Organisation|Team-Organisation]]
 * [[Software Guidebook|Software-Guidebook]]
 * [[GUI / Design|GUI-Design]]
 
