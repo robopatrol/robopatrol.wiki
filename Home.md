@@ -1,6 +1,6 @@
 # Robo-Patrol
 
-> Welcome to the Robo-Patrol Documentation-Wiki. You'll find all the information on these pages.
+> Welcome to the Robo-Patrol Documentation-Wiki. You'll find all the information on these pages. Please use the navigation in the menu on the right-hand side.
 
 ## Project Mgmt
 - [[Team-Organisation]]
