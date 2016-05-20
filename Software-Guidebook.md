@@ -6,7 +6,7 @@
 - [[Context|software-guidebook#context]]
 - _[[Quality Attributes|software-guidebook#quality-attributes]]_
 - [[Principles|software-guidebook#principles]]
-- _[[Architecture|software-guidebook#architecture]]_
+- [[Architecture|software-guidebook#architecture]]
 - _[[Deployment|software-guidebook#deployment]]_
 
 # The vision of Robo-Patrol
