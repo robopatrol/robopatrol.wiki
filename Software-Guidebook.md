@@ -83,7 +83,11 @@ The Java-based technology stack of the REST server consists of:
 
 ## Client Web Application
 
-`TODO`
+The web application is written in JavaScript and using the framework [Aurelia](http://aurelia.io/). 
+
+Aurelia follows the ES 2016 standard and offers features such as two-way data binding, has a broad language support and is easily testable. Thanks to Aurelia’s ES 2016 support modern JavaScript can be utilized, which then gets translated to a previous version of JavaScript, so that slightly older or non-standard-compliant browsers can still run the application.
+
+The resources are fetched from the server via REST, and it communicates with the TurtleBot via [ROS Topics](http://wiki.ros.org/Topics).
 
 ## ROS Bridge and Nodes
 
