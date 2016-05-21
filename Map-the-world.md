@@ -1,16 +1,21 @@
-# SLAM with Robopatrol mapping.launch
+# Simultaneous Mapping And Localisation (SLAM) with Robopatrol
 
    ```sh
    cd ~/catkin_ws
    source devel/setup.bash
-   roslaunch robopatrol mapping.launch
+   roslaunch robopatrol simulation.launch
    ```
-This launches Gazebo Simulator and gmapping SLAM. Teleoperate the turtlebot. Gmapping registers scan and tf messages.
+This launches Gazebo Simulator with a map_server and gmapping for SLAM.
+The robot patrols the map autonomously. Gmapping registers scan and tf messages.
 
 Save the map to a bitmap file:
    ```sh
    cd ~/catkin_ws/src/robopatrol/src/slam
    python createMap.py
+   ```
+Alternative with map_server node:
+   ```sh
+   rosrun map_server map_saver
    ```
 
 # Explore and map with ROSBAG
