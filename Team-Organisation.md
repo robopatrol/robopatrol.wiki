@@ -19,6 +19,7 @@
 * Code: [Github](https://github.com/robopatrol)
 * Developer Documentation: Committed Markdown files, versioned inside the respective code repository.
 * Testing / Continuous Integration: [Travis CI](https://travis-ci.org/DeeVeX/Robo-Patrol)
+* Deployment: [Docker](https://hub.docker.com/u/robopatrol/)
 
 ### Planning Tools
 
