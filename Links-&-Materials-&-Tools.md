@@ -9,14 +9,13 @@
 ## Materials and Resources
 
 ### General
-* Lear Turtlebot (http://learn.turtlebot.com) and associated code (https://github.com/markwsilliman/turtlebot)
+* Learn Turtlebot (http://learn.turtlebot.com) and associated code (https://github.com/markwsilliman/turtlebot)
 * ROS Turtlebot wiki (http://wiki.ros.org/Robots/TurtleBot)
 * roslibjs (http://wiki.ros.org/roslibjs)
 
 ### Create topics, services and actions on turtlebot
-* Create custom topic (?)
 * Create custom service (http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28python%29)
-* Create custom action server (http://wiki.ros.org/actionlib_tutorials/Tutorials/Writing%20a%20Simple%20Action%20Server%20using%20the%20Execute%20Callback%20%28Python%29) 
+* Create custom action client (http://wiki.ros.org/actionlib_tutorials/Tutorials/Writing%20a%20Simple%20Action%20Client%20%28Python%29) 
 
 ### Examples
 * roslibjs examples (https://github.com/RobotWebTools/roslibjs/tree/develop/examples)
