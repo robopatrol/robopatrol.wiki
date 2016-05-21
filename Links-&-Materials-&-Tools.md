@@ -10,6 +10,7 @@
 
 ### General
 * Learn Turtlebot (http://learn.turtlebot.com) and associated code (https://github.com/markwsilliman/turtlebot)
+* ROS navigation stack (http://www.hessmer.org/blog/2011/04/24/using-the-ros-navigation-stack/)
 * ROS Turtlebot wiki (http://wiki.ros.org/Robots/TurtleBot)
 * roslibjs (http://wiki.ros.org/roslibjs)
 
