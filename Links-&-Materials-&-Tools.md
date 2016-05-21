@@ -3,6 +3,7 @@
 * Hardware: TurtleBot 2 (http://www.turtlebot.com/)
 * TurtleBot runs Ubuntu with ROS (http://wiki.ros.org/)
 * Programming Language: Python (IDE: PyCharm)
+* Markup language: XML, XACRO (launch files, robot model description)
 * Robot Web Tools (http://robotwebtools.org/)
 
 ## Materials and Resources
