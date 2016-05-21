@@ -17,14 +17,12 @@ Robo-Patrol connects to your WiFi network and provides an easy-to-use interface 
 
 # Goals and Functionality
 
-> TODO: Link to user-stories here...
-
 Our goal is to create a fun robot-companion that requires very little configuration, and can be used by anyone with a web browser.
 
 ## Features
 
 - Robo-Patrol can automatically explore and map his surroundings.
-- The robot creates automatically generates patrolling routes and schedules.
+- The robot follows user-defined patrolling routes and schedules.
 - Continuously, the map is kept up-to-date as changes are detected during patrolling.
 
 For more advanced features, there's an interactive UI, where the user can:
@@ -32,6 +30,16 @@ For more advanced features, there's an interactive UI, where the user can:
 - view reports that show what happened in previous patrols
 - capture photos or videos during the patrol
 - set patrol routes manually
+
+## User Stories
+
+* [RP-10 On command, the robot explores and maps his surroundings](https://robopatrol.myjetbrains.com/youtrack/issue/RP-10)
+* [RP-9 The robot knowns where his charging station is located](https://robopatrol.myjetbrains.com/youtrack/issue/RP-9)
+* [RP-57 Bot drives a route defined by user](https://robopatrol.myjetbrains.com/youtrack/issue/RP-57)
+* [RP-16 The user can access the GUI](https://robopatrol.myjetbrains.com/youtrack/issue/RP-16)
+* [RP-49 User can set waypoints on a map](https://robopatrol.myjetbrains.com/youtrack/issue/RP-49)
+* [RP-37 During a patrol, the turtlebot takes photos or video](https://robopatrol.myjetbrains.com/youtrack/issue/RP-37)
+
 
 # Context
 
