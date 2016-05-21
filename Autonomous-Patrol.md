@@ -4,7 +4,7 @@ Launch the patrol and explore the map:
    ```sh
    cd ~/catkin_ws
    source devel/setup.bash
-   roslaunch robopatrol autopatrol.launch
+   roslaunch robopatrol simulation.launch
    ```
 
 The ROS node can be started individually by running the command:
