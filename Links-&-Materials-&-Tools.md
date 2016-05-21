@@ -5,6 +5,7 @@
 * Programming Language: Python (IDE: PyCharm)
 * Markup language: XML, XACRO (launch files, robot model description)
 * Robot Web Tools (http://robotwebtools.org/)
+* Deployment: (https://hub.docker.com/u/robopatrol/)
 
 ## Materials and Resources
 
