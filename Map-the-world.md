@@ -10,8 +10,7 @@ The robot patrols the map autonomously. Gmapping registers scan and tf messages.
 
 Save the map to a bitmap file:
    ```sh
-   cd ~/catkin_ws/src/robopatrol/src/slam
-   python createMap.py
+   python ~/catkin_ws/src/robopatrol/src/slam/createMap.py
    ```
 Alternative with map_server node:
    ```sh
