@@ -3,10 +3,16 @@
 
 - [[The vision of Robo-Patrol|software-guidebook#the-vision-of-robo-patrol]]
 - _[[Goals and Functionality|software-guidebook#goals-and-functionality]]_
+  - [[Features|software-guidebook#features]]
+  - [[User Stories|software-guidebook#user-stories]]
 - [[Context|software-guidebook#context]]
 - _[[Quality Attributes|software-guidebook#quality-attributes]]_
 - [[Principles|software-guidebook#principles]]
+  - [[Testing|software-guidebook#testing]]
 - [[Architecture|software-guidebook#architecture]]
+  - [[REST Server|software-guidebook#rest-server]]
+  - [[Client Web application|software-guidebook#client-web-application]]
+  - [[ROS Bridge and Nodes|software-guidebook#ros-bridge-and-nodes]]
 - _[[Deployment|software-guidebook#deployment]]_
 
 # The vision of Robo-Patrol
