@@ -1,10 +1,9 @@
 # [[Robo-Patrol|Home]]
 
-## Project Mgmt
 * [[Team Organisation|Team-Organisation]]
 * [[Software Guidebook|Software-Guidebook]]
 
-### Planning
+## Planning
 
 * [[Sprints / Retrospectives / Reviews|planning#sprints--retrospecives--reviews]]
 * [[Impediment Backlog|planning#impediment-backlog]]
@@ -17,6 +16,6 @@
 * [[Scheduler]]
 * [[GUI / Design|GUI-Design]]
 
-### Miscellaneous
+## Miscellaneous
 
 * [[Links & Materials & Tools]]
