@@ -1,19 +1,17 @@
 ## Contents
-> Not fully completed chapters are written in _italic_
 
 - [[The vision of Robo-Patrol|software-guidebook#the-vision-of-robo-patrol]]
-- _[[Goals and Functionality|software-guidebook#goals-and-functionality]]_
+- [[Goals and Functionality|software-guidebook#goals-and-functionality]]
   - [[Features|software-guidebook#features]]
   - [[User Stories|software-guidebook#user-stories]]
 - [[Context|software-guidebook#context]]
-- _[[Quality Attributes|software-guidebook#quality-attributes]]_
 - [[Principles|software-guidebook#principles]]
   - [[Testing|software-guidebook#testing]]
 - [[Architecture|software-guidebook#architecture]]
   - [[REST Server|software-guidebook#rest-server]]
   - [[Client Web application|software-guidebook#client-web-application]]
   - [[ROS Bridge and Nodes|software-guidebook#ros-bridge-and-nodes]]
-- _[[Deployment|software-guidebook#deployment]]_
+- [[Deployment|software-guidebook#deployment]]
 
 # The vision of Robo-Patrol
 
@@ -56,10 +54,6 @@ The hardware basis for Robo-Patrol is the Roomba-like [Turtlebot](http://www.tur
 Our Robo-Patrol project has two main tasks:
 * Interface with ROS to control the robots movements, camera, and other built-in hardware.
 * Provide a user-facing application that provides information and configuration options.
-
-# Quality Attributes
-
-> TODO
 
 # Principles
 
