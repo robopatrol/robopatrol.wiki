@@ -11,8 +11,7 @@
 
 ## Development
 
-* [_ROS Installation_](https://github.com/robopatrol/robopatrol/blob/master/docs/installation.md)
-* [_Project Setup_](https://github.com/robopatrol/robopatrol/blob/master/docs/project-setup.md)
+* [Technical Documentantion](https://github.com/robopatrol/robopatrol/tree/master/docs)
 * [[Charging]]
 * [[Map the world]]
 * [[Scheduler]]
