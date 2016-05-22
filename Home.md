@@ -1,6 +1,6 @@
 # Robopatrol
 
-Welcome to the Robopatrol Documentation-Wiki. The Sidebar contains links to all of the documentation.
+Welcome to the Robopatrol Documentation-Wiki. The sidebar contains links to all of the documentation.
 
 ## Current Release
 
