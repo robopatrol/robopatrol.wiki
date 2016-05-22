@@ -6,7 +6,7 @@
 
 ### Planning
 
-* [[Sprints & Retrospectives & Reviews|planning#sprints--retrospecives--reviews]]
+* [[Sprints / Retrospectives / Reviews|planning#sprints--retrospecives--reviews]]
 * [[Impediment Backlog|planning#impediment-backlog]]
 
 ## Development
