@@ -39,6 +39,8 @@ For more advanced features, there's an interactive UI, where the user can:
 
 ## User Stories
 
+These are the main user stories, ordered by priority. Each Story is broken down into smaller tasks during Sprint Plannings.
+
 * [RP-10 On command, the robot explores and maps his surroundings](https://robopatrol.myjetbrains.com/youtrack/issue/RP-10)
 * [RP-9 The robot knowns where his charging station is located](https://robopatrol.myjetbrains.com/youtrack/issue/RP-9)
 * [RP-57 Bot drives a route defined by user](https://robopatrol.myjetbrains.com/youtrack/issue/RP-57)
