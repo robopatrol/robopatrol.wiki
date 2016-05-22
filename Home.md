@@ -1,6 +1,12 @@
-# Robo-Patrol
+# Robopatrol
 
-Welcome to the Robo-Patrol Documentation-Wiki. The Sidebar contains links to all of the documentation.
+Welcome to the Robopatrol Documentation-Wiki. The Sidebar contains links to all of the documentation.
+
+## Current Release
+
+[Installer](https://github.com/robopatrol/robopatrol-install): Install and run the latest version of Robopatrol.
+
+[Docker Images](https://hub.docker.com/u/robopatrol/)
 
 ## Repositories
 
