@@ -1,22 +1,13 @@
 # Robo-Patrol
 
-> Welcome to the Robo-Patrol Documentation-Wiki. You'll find all the information on these pages. The wiki is structured into the following sections:
+Welcome to the Robo-Patrol Documentation-Wiki. The Sidebar contains links to all of the documentation.
 
-## Project Mgmt
-- [[Team-Organisation]]
-- [[Software-Guidebook]]
+## Repositories
 
-### Planning
-- [[Sprints & Retrospectives & Reviews|Planning#sprints--retrospectives--reviews]]
-- [[Impediment Backlog|Planning#impediment-backlog]]
+[robopatrol/robopatrol](https://github.com/robopatrol/robopatrol): [![Travis Build Status](https://travis-ci.org/robopatrol/robopatrol.svg?branch=master)](https://travis-ci.org/robopatrol/robopatrol)
+[![Coverage Status](https://coveralls.io/repos/github/robopatrol/robopatrol/badge.svg?branch=master)](https://coveralls.io/github/robopatrol/robopatrol?branch=master)
 
-## Development
-- [Technical Documentantion](https://github.com/robopatrol/robopatrol/tree/master/docs)
-- [[Charging]]
-- [[Map the world]]
-- [[Scheduler]]
-- [[Autonomous-Patrol]]
-- [[Gui-Design]]
+[robopatrol/robopatrol-server](https://github.com/robopatrol/robopatrol-server): [![Build Status](https://travis-ci.org/robopatrol/robopatrol-server.svg?branch=master)](https://travis-ci.org/robopatrol/robopatrol-server) [![codecov.io](https://codecov.io/github/robopatrol/robopatrol-server/coverage.svg?branch=master)](https://codecov.io/github/robopatrol/robopatrol-server?branch=master)
 
-### Miscellaneous
-- [[Links & Materials & Tools]]
+[robopatrol/robopatrol-webapp](https://github.com/robopatrol/robopatrol-webapp): [![Travis Build Status](https://travis-ci.org/robopatrol/robopatrol-webapp.svg?branch=master)](https://travis-ci.org/robopatrol/robopatrol-webapp)
+[![Coverage Status](https://coveralls.io/repos/github/robopatrol/robopatrol-webapp/badge.svg?branch=master)](https://coveralls.io/github/robopatrol/robopatrol-webapp?branch=master)
