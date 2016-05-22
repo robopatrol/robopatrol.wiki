@@ -117,8 +117,8 @@ Services are synchronous remote procedure calls.
 
 ![ROS Computation Graph Architecture](img/ROSComputationGraph.png)
 
-# Deployment
+# Release / Deployment
 
-> TODO: How to install all software components onto a Turtlebot?
+The modules (ROS nodes, REST server, web app) are released as Docker images. All images are published on the [Docker Hub](https://hub.docker.com/u/robopatrol/). Releasing instructions for each module can be found in he corresponding repository.
 
-* The REST server is packaged as a `.zip`. Inside the archive there are `.jar` files and shell scripts to launch the server application.
+The [Installer](https://github.com/robopatrol/robopatrol-install) uses "Docker Compose" do launch and link all components together. Installation instructions can also be found in that repository's `README.md`.
