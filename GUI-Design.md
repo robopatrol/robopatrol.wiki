@@ -1,6 +1,9 @@
 #Actual Homepage
-> TODO: screeny of Webapp
+This is the navigation of the webapp. It is showing only the enabled nav-points.
+![home](https://github.com/robopatrol/robopatrol-webapp/blob/master/img/UIDS/screen_nav.png)
 
+This is how the homepage of the webapp looks like.
+![home](https://github.com/robopatrol/robopatrol-webapp/blob/master/img/UIDS/screen_home.png)
 #Rough Sketches
 ##Home screen
 ![home](https://github.com/robopatrol/robopatrol-webapp/blob/master/img/UIDS/home.JPG)
